@@ -46,7 +46,7 @@ Et en privé : [jules4real.eu](https://jules4real.eu), son espace client, et ft_
 
 - **Epitech**, Toulouse — depuis 2024
 - **École 42**, Paris — depuis 2024
-- **Stage chez Eftway**, Toulouse — juillet à décembre 2025 : migration d'une instance Odoo vers une version plus récente, avec tous les modules maison de l'entreprise
+- **Stage chez Efiway**, Toulouse — juillet à décembre 2025 : migration d'une instance Odoo vers une version plus récente, avec tous les modules maison de l'entreprise
 - **Jules4Real** — sites vitrines pour les commerces de Toulouse et alentour
 
 </details>
